@@ -21,6 +21,6 @@
  * Co-developer: Jazz Yao-Tsung Wang, Steven Shiau, Ceasar Sun, Yavor Nikolov
  * Operating System: Linux
  * License: GNU General Public License (GPL)
- * Related Project: [http://drbl.sf.net Diskless Remote Boot Linux (a.k.a DRBL)], [http://clonezilla.sf.net Clonezilla]
+ * Related Project: Diskless Remote Boot Linux (a.k.a DRBL) and Clonezilla
 
 
