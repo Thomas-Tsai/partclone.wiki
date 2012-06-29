@@ -2,7 +2,8 @@
 
 '''Partclone''' is a project similar to the well-known backup utility "Partition Image" a.k.a partimage. Partclone provides utilities to back up and restore used-blocks of a partition and it is designed for higher compatibility of the file system by using existing library,  e.g. e2fslibs is used to read and write the ext2 partition.
 
-'''Partclone''' now supports ext2, ext3, hfs+, reiser3.5, reiser3.6, reiser4, ext4 and btrfs.We made some utilies:
+= Supported File System =
+'''Partclone''' now supports ext2, ext3, ext4, hfs+, reiserfs, reiser4, vmfs3, vmfs5, jfs, ufs, xfs ,fat, ntfs and btrfs.We made some utilies:
  * partclone.ext2, clone.ext3, clone.extfs
  * partclone.ext4 (need e2fsprogs-1.41.3 or higher version)
  * partclone.reiserfs
@@ -15,6 +16,16 @@
  * partclone.vmfs
  * partclone.jfs
  * partclone.btrfs (based on btrfs-tools 0.19)
+
+= Usage =
+ * partclone.[extfs, reiserfs, fat, ntfs ...]
+ * partclone.dd
+ * partclone.chkimg
+ * partclone.info
+ * partclone.restore
+ * partclone.ntfsreloc
+ * partclone.VMFS_volume_member
+ * more usage tips 
 
 = Team Information =
  * Project Admins: Thomas_Tsai
