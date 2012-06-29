@@ -27,6 +27,11 @@
 * [[partclone.VMFS_volume_member]]
 * [[Tips|more Tips]]
 
+= Installation =
+* [[Debian/Ubuntu]]
+* [[Fedora/Red Hat]]
+* [[Source code]]
+
 = Team Information =
  Project Admins: Thomas_Tsai
  Co-developer: Jazz Yao-Tsung Wang, Steven Shiau, Ceasar Sun, Yavor Nikolov
