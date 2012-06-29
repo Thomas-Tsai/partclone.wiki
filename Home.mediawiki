@@ -4,32 +4,32 @@
 
 = Supported File System =
 '''Partclone''' now supports ext2, ext3, ext4, hfs+, reiserfs, reiser4, vmfs3, vmfs5, jfs, ufs, xfs ,fat, ntfs and btrfs.We made some utilies:
- * partclone.ext2, clone.ext3, clone.extfs
- * partclone.ext4 (need e2fsprogs-1.41.3 or higher version)
- * partclone.reiserfs
- * partclone.reiser4
- * partclone.xfs
- * partclone.fat
- * partclone.hfsp
- * partclone.ntfs
- * partclone.ufs
- * partclone.vmfs
- * partclone.jfs
- * partclone.btrfs (based on btrfs-tools 0.19)
+* partclone.ext2, clone.ext3, clone.extfs
+* partclone.ext4 (need e2fsprogs-1.41.3 or higher version)
+* partclone.reiserfs
+* partclone.reiser4
+* partclone.xfs
+* partclone.fat
+* partclone.hfsp
+* partclone.ntfs
+* partclone.ufs
+* partclone.vmfs
+* partclone.jfs
+* partclone.btrfs (based on btrfs-tools 0.19)
 
 = Usage =
- * partclone.[extfs, reiserfs, fat, ntfs ...]
- * partclone.dd
- * partclone.chkimg
- * partclone.info
- * partclone.restore
- * partclone.ntfsreloc
- * partclone.VMFS_volume_member
- * more usage tips 
+* [[partclone]].[extfs, reiserfs, fat, ntfs ...]
+* [[partclone.dd]]
+* [[partclone.chkimg]]
+* [[partclone.info]]
+* [[partclone.restore]]
+* [[partclone.ntfsreloc]]
+* [[partclone.VMFS_volume_member]]
+* [more Tips]
 
 = Team Information =
- * Project Admins: Thomas_Tsai
- * Co-developer: Jazz Yao-Tsung Wang, Steven Shiau, Ceasar Sun, Yavor Nikolov
- * Operating System: Linux
- * License: GNU General Public License (GPL)
- * Related Project: Diskless Remote Boot Linux (a.k.a DRBL) and Clonezilla
+ Project Admins: Thomas_Tsai
+ Co-developer: Jazz Yao-Tsung Wang, Steven Shiau, Ceasar Sun, Yavor Nikolov
+ Operating System: Linux
+ License: GNU General Public License (GPL)
+ Related Project: Diskless Remote Boot Linux (a.k.a DRBL) and Clonezilla
