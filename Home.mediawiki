@@ -18,7 +18,7 @@
 * partclone.btrfs (based on btrfs-tools 0.19)
 
 = Usage =
-* [[partclone]].[extfs, reiserfs, fat, ntfs ...]
+* [[partclone]].extfs, reiserfs, fat, ntfs ...
 * [[partclone.dd]]
 * [[partclone.chkimg]]
 * [[partclone.info]]
