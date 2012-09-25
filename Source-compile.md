@@ -8,6 +8,7 @@ http://sourceforge.net/projects/partclone/files/
 
 ## Add DRBL Repository (ALL File System Support) (need root permission)
     deb http://free.nchc.org.tw/drbl-core drbl stable testing unstable dev
+    deb-src http://free.nchc.org.tw/drbl-core drbl stable testing unstable dev
 
 and add repository key
 
