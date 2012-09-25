@@ -28,9 +28,9 @@
 * [[Tips|more Tips]]
 
 = Installation =
-* [[Debian/Ubuntu]]
-* [[Fedora/Red Hat]]
-* [[Source code]]
+* [[debian-ubuntu | Debian/Ubuntu]]
+* [[fedora | Fedora/Red Hat]]
+* [[source compile | Source code]]
 
 = Team Information =
  Project Admins: Thomas_Tsai
