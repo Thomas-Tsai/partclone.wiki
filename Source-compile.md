@@ -7,11 +7,12 @@ git@github.com:Thomas-Tsai/partclone.git
 http://sourceforge.net/projects/partclone/files/
 
 ## Add DRBL Repository (ALL File System Support) (need root permission)
-    deb http://free.nchc.org.tw/drbl drbl-core stable testing unstable dev
+    deb http://free.nchc.org.tw/drbl-core drbl stable testing unstable dev
 
 and add repository key
 
     wget http://drbl.nchc.org.tw/GPG-KEY-DRBL; apt-key add GPG-KEY-DRBL
+    apt-get update
     apt-get build-dep partclone
     ./configure --enable-all --enable-ncursesw
     make
