@@ -8,5 +8,7 @@ http://sourceforge.net/projects/partclone/files/
 
 
 ./configure --enable-all --enable-ncursesw
+
 make
+
 make install
