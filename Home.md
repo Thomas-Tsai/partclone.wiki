@@ -86,8 +86,12 @@ Installation
 Team Information
 ----------------
 
- Project Admins: Thomas_Tsai
- Co-developer: Jazz Yao-Tsung Wang, Steven Shiau, Ceasar Sun, Yavor Nikolov
- Operating System: Linux
- License: GNU General Public License (GPL)
- Related Project: Diskless Remote Boot Linux (a.k.a DRBL) and Clonezilla
+Project Admins: Thomas_Tsai
+
+Co-developer: Jazz Yao-Tsung Wang, Steven Shiau, Ceasar Sun, Yavor Nikolov
+
+Operating System: Linux
+
+License: GNU General Public License (GPL)
+
+Related Project: Diskless Remote Boot Linux (a.k.a [DRBL](drbl.org)) and [Clonezilla](clonezilla.org)
