@@ -54,6 +54,7 @@ The goal of Partclone is to support most major file systems in the world. We spe
 
 ### Other Features
 
+| features    | description                                           | partclone.blabla
 | ----------- | ----------------------------------------------------- | --------------------------------
 | dd          | raw copy any file                                     |  partclone.dd
 | imgchk      | check image file                                      |  partclone.chkimg
@@ -61,7 +62,6 @@ The goal of Partclone is to support most major file systems in the world. We spe
 | restore     | restore any image made from partclone                 |  partclone.restore
 | ntfs reloc  | deals with braindeadness with moving NTFS filesystems |  partclone.ntfsreloc
 | vmfs type   | get vmfs type                                         |  partclone.VMFS\_volume\_member
-| ----------- | ----------------------------------------------------- | --------------------------------
 
 
 Usage
