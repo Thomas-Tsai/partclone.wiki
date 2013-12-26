@@ -38,7 +38,7 @@ Usage
 * [artclone.restore]()
 * [partclone.ntfsreloc]()
 * [partclone.VMFS_volume_member]()
-* [more Tips](Tips)
+* [more Tips](wiki/Tips)
 
 Installation
 ------------
