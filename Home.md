@@ -43,20 +43,15 @@ Usage
 Installation
 ------------
 
-* [Debian/Ubuntu](Debian-ubuntu)
-* [Fedora/Red Hat](Fedora)
-* [Source code](Source-compile)
+* [Debian/Ubuntu](wiki/Debian-ubuntu)
+* [Fedora/Red Hat](wiki/Fedora)
+* [Source code](wiki/Source-compile)
 
 Team Information
 ----------------
 
  Project Admins: Thomas_Tsai
-
  Co-developer: Jazz Yao-Tsung Wang, Steven Shiau, Ceasar Sun, Yavor Nikolov
- 
  Operating System: Linux
- 
  License: GNU General Public License (GPL)
- 
  Related Project: Diskless Remote Boot Linux (a.k.a DRBL) and Clonezilla
-
