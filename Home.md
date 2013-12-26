@@ -38,14 +38,14 @@ Usage
 * [artclone.restore]()
 * [partclone.ntfsreloc]()
 * [partclone.VMFS_volume_member]()
-* [Tips|more Tips](Tips)
+* [more Tips](Tips)
 
 Installation
 ------------
 
-* [Debian/Ubuntu](debian)
+* [Debian/Ubuntu](Debian-ubuntu)
 * [Fedora/Red Hat](Fedora)
-* [Source code](source_code)
+* [Source code](Source-compile)
 
 Team Information
 ----------------
