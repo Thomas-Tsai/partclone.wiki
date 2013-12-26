@@ -94,4 +94,4 @@ Operating System: Linux
 
 License: GNU General Public License (GPL)
 
-Related Project: Diskless Remote Boot Linux (a.k.a [DRBL](drbl.org)) and [Clonezilla](clonezilla.org)
+Related Project: Diskless Remote Boot Linux (a.k.a [DRBL](http://drbl.org)) and [Clonezilla](http://clonezilla.org)
