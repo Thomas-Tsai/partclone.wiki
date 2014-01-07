@@ -84,6 +84,7 @@ Installation
 * [Debian/Ubuntu](wiki/Debian-ubuntu)
 * [Fedora/Red Hat](wiki/Fedora)
 * [Source code](wiki/Source-compile)
+* [Build Debian Package](wiki/Build-Package)
 
 Team Information
 ----------------
