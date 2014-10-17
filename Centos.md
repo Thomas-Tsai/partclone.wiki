@@ -1,5 +1,5 @@
 ## Centos7 with docker
-some basci develop package for develop and compile:
+some basic develop package for develop and compile:
 
     yum update
     yum install gcc glibc glibc-common 
@@ -9,14 +9,14 @@ some basci develop package for develop and compile:
     yum install rpm-build
 
 
-### for dependence libraries:
+### for dependence libraries
 
     yum install ncurses-devel ncurses-libs
     yum install e2fsprogs-devel
     yum install libblkid-devel
     yum install fuse
 
-### some package need enable EPEL repository:
+### some package need enable EPEL repository
 
     su -c 'rpm -Uvh http://download.fedoraproject.org/pub/epel/7/x86_64/e/epel-release-7-2.noarch.rpm'
     yum install ntfs-3g-devel
