@@ -18,3 +18,7 @@ and add repository key
     ./configure --enable-all --enable-ncursesw
     make
     make install
+
+### Centos Compile
+
+check [here](Centos)
