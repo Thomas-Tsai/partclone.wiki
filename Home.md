@@ -10,7 +10,7 @@ Features
 
 **Partclone** provides utilities to back up and restore used-blocks of a partition and it is designed for higher compatibility of the file system by using existing library, e.g. e2fslibs is used to read and write the ext2 partition.
 
-The goal of Partclone is to support most major file systems in the world. We spend much time to do this and continual develop for new file systame. Partclone is an **image engine**, not only to **save** the file system to an image or to **restore** an image to a partition, but also to clone devices. It also supports **pipe**, **stdin** and **stdout** which is helpful for advanced administrator to script special features via partclone utilities. For **rescue** situation, the rescue mode of Partclone would try to skip bad blocks and backup all good blocks for the partitions. The **ddrescue** program is another better solution to save bad disk while with partclone's help by listing all used blocks as **domain file**, it could make ddrescue smarter and faster when dumping a partition. All Partclone commands are in text mode and **ncurses** interface. If you prefer to save more resource, **quiet mode** could be used. All backup blocks will be vertified by **crc32** to make sure the data are correct. You could check the [usage docs](wiki/usage) to get more information.
+The goal of Partclone is to support most major file systems in the world. We spend much time to do this and continual develop for new file systame. Partclone is an **image engine**, not only to **save** the file system to an image or to **restore** an image to a partition, but also to clone devices. It also supports **pipe**, **stdin** and **stdout** which is helpful for advanced administrator to script special features via partclone utilities. For **rescue** situation, the rescue mode of Partclone would try to skip bad blocks and backup all good blocks for the partitions. The **ddrescue** program is another better solution to save bad disk while with partclone's help by listing all used blocks as **domain file**, it could make ddrescue smarter and faster when dumping a partition. All Partclone commands are in text mode and **ncurses** interface. If you prefer to save more resource, **quiet mode** could be used. All backup blocks will be vertified by **crc32** to make sure the data are correct. You could check the [usage docs](Usage) to get more information.
 
 Supported File System
 ---------------------
@@ -74,22 +74,22 @@ Supported File System
 Usage
 -----
 
-* [partclone](wiki/partclone).extfs, reiserfs, fat, ntfs ...
-* [partclone.dd](wiki/partclone.dd)
-* [partclone.chkimg](wiki/partclone.chkimg)
-* [partclone.info](wiki/partclone.info)
-* [artclone.restore](wiki/partclone.restore)
-* [partclone.ntfsreloc](wiki/partclone.ntfsreloc)
-* [partclone.VMFS_volume_member](wiki/partclone.VMFS_volume_member)
-* [more Tips](wiki/Tips)
+* [partclone](partclone).extfs, reiserfs, fat, ntfs ...
+* [partclone.dd](partclone.dd)
+* [partclone.chkimg](partclone.chkimg)
+* [partclone.info](partclone.info)
+* [artclone.restore](partclone.restore)
+* [partclone.ntfsreloc](partclone.ntfsreloc)
+* [partclone.VMFS_volume_member](partclone.VMFS_volume_member)
+* [more Tips](Tips)
 
 Installation
 ------------
 
-* [Debian/Ubuntu](wiki/Debian-ubuntu)
-* [Fedora/Red Hat/Centos](wiki/Centos)
-* [Source code](wiki/Source-compile)
-* [Build Debian Package](wiki/Build-Package)
+* [Debian/Ubuntu](Debian-ubuntu)
+* [Fedora/Red Hat/Centos](Centos)
+* [Source code](Source-compile)
+* [Build Debian Package](Build-Package)
 
 Team Information
 ----------------
