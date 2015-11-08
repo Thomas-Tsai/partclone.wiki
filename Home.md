@@ -73,13 +73,13 @@ The goal of Partclone is to support most major file systems in the world. We spe
 Usage
 -----
 
-* [partclone](wiki/partclone.md).extfs, reiserfs, fat, ntfs ...
-* [partclone.dd](wiki/partclone.dd.md)
-* [partclone.chkimg](wiki/partclone.chkimg.md)
-* [partclone.info](wiki/partclone.info.md)
-* [artclone.restore](wiki/partclone.restore.md)
-* [partclone.ntfsreloc](wiki/partclone.ntfsreloc.md)
-* [partclone.VMFS_volume_member](wiki/partclone.VMFS_volume_member.md)
+* [partclone](wiki/partclone).extfs, reiserfs, fat, ntfs ...
+* [partclone.dd](wiki/partclone.dd)
+* [partclone.chkimg](wiki/partclone.chkimg)
+* [partclone.info](wiki/partclone.info)
+* [artclone.restore](wiki/partclone.restore)
+* [partclone.ntfsreloc](wiki/partclone.ntfsreloc)
+* [partclone.VMFS_volume_member](wiki/partclone.VMFS_volume_member)
 * [more Tips](wiki/Tips)
 
 Installation
