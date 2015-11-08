@@ -4,6 +4,6 @@
 
 * [Installation](Home#installation)
 
-* [Usage](wiki/Usage)
+* [Usage](/wiki/Usage)
 
-* [Tips](wiki/Tips)
+* [Tips](/wiki/Tips)
