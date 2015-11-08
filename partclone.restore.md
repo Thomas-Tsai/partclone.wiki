@@ -1,39 +1,66 @@
 Don't edit this page directly, it is converted from man page.
 
 
-    PARTCLONE.RESTORE(8)							  Partclone User Manual 						    PARTCLONE.RESTORE(8)
+    PARTCLONE.RESTORE(8)					
+    		  Partclone User Manual 		
+    				    PARTCLONE.RESTORE(8)
     
     
     
     NAME
-           partclone.restore - restore partclone image to device.
+           partclone.restore - restore partclone image to 
+    device.
     
     SYNOPSIS
-           partclone.restore {[-s | --source] source} {[[-o | --output] [-O | --overwrite]] target}
-    			 [[-dX | --debug=X] [--restore_raw_file] [-z | --buffer_size] [-N | --ncurses] [-q | --quiet] [-f | --UI-fresh] [-F | --force] [-I | --ignore_fschk] [--ignore_crc] [-X | --dialog] [-C | --nocheck] [-R | --rescue] [-L | --logfile] logfile]
+           partclone.restore {[-s | --source] source} {[[-o | 
+    --output] [-O | --overwrite]] target}
+    			 [[-dX | --debug=X] 
+    [--restore_raw_file] [-z | --buffer_size] [-N | --ncurses] 
+    [-q | --quiet] [-f | --UI-fresh] [-F | --force] [-I | 
+    --ignore_fschk] [--ignore_crc] [-X | --dialog] [-C | 
+    --nocheck] [-R | --rescue] [-L | --logfile] logfile]
     
     DESCRIPTION
-           partclone.restore is a part of Partclone project to restore all image made from partclone.[fstype] or partclone.dd. Partclone provide utilities to backup used
-           blocks and design for higher compatibility of the file system by using existing library, e.g. e2fslibs is used to read the used block of ext2 partition.
+           partclone.restore is a part of Partclone project to 
+    restore all image made from partclone.[fstype] or 
+    partclone.dd. Partclone provide utilities to backup used
+           blocks and design for higher compatibility of the 
+    file system by using existing library, e.g. e2fslibs is 
+    used to read the used block of ext2 partition.
     
-           Partclone supported file system include btrfs, ext2, ext3, ext4, reiserfs, reiser4, xfs and jfs for LINUX. Also support some non-linux operation system, ex:
-           NTFS, FAT, EXFAT(for Windows), HFS plus(APPLE MAC OS), UFS2(FreeBSD), VMFS(VMWare Vsphere). All partclone utils could be run like partclone.xxx is very smiliar
-           fsck or mkfs. For example, for backup/restore hfsplus, just run partclone.hfsp.
+           Partclone supported file system include btrfs, ext2, 
+    ext3, ext4, reiserfs, reiser4, xfs and jfs for LINUX. Also 
+    support some non-linux operation system, ex:
+           NTFS, FAT, EXFAT(for Windows), HFS plus(APPLE MAC 
+    OS), UFS2(FreeBSD), VMFS(VMWare Vsphere). All partclone 
+    utils could be run like partclone.xxx is very smiliar
+           fsck or mkfs. For example, for backup/restore 
+    hfsplus, just run partclone.hfsp.
     
     OPTIONS
-           The program follows the usual GNU command line syntax, with long options starting with two dashes (`-'). A summary of options is included below.
+           The program follows the usual GNU command line 
+    syntax, with long options starting with two dashes (`-'). A 
+    summary of options is included below.
     
            -s FILE, --source FILE
-    	   Source FILE. The FILE could be a image file(made by partclone) or device depend on your action. Normanly, backup source is device, restore source is image
+    	   Source FILE. The FILE could be a image file(made 
+    by partclone) or device depend on your action. Normanly, 
+    backup source is device, restore source is image
     	   file.
     
-    	   Receving data from pipe line is supported ONLY for restoring, just ignore -s option or use '-' means receive data from stdin.
+    	   Receving data from pipe line is supported ONLY 
+    for restoring, just ignore -s option or use '-' means 
+    receive data from stdin.
     
            -o FILE, --output FILE
-    	   Output FILE. The FILE could be a image file(partclone will generate) or device depend on your action. Normanly, backup output to image file and restore
+    	   Output FILE. The FILE could be a image 
+    file(partclone will generate) or device depend on your 
+    action. Normanly, backup output to image file and restore
     	   output to device.
     
-    	   Sending data to pipe line is also supported ONLY for back-up, just ignore -o option or use '-' means send data to stdout.
+    	   Sending data to pipe line is also supported ONLY 
+    for back-up, just ignore -o option or use '-' means send 
+    data to stdout.
     
            -O FILE, --overwrite FILE
     	   Overwrite FILE, overwriting if exists.
@@ -42,7 +69,8 @@ Don't edit this page directly, it is converted from man page.
     	   Creating special raw file for loop device.
     
            -l FILE, --logfile FILE
-    	   put special path to record partclone log information.(default /var/log/partclone.log)
+    	   put special path to record partclone log 
+    information.(default /var/log/partclone.log)
     
            -R, --rescue
     	   Continue after disk read errors.
@@ -88,20 +116,25 @@ Don't edit this page directly, it is converted from man page.
     	   The log file of partclone.restore
     
     EXAMPLES
-    	    restore /dev/hda1 from hda1.img and display debug information.
+    	    restore /dev/hda1 from hda1.img and display 
+    debug information.
     	     partclone.restore -d -s hda1.img -o /dev/hda1
     
-    	    restore image from clonezilla(split, gzip,) with stdin source
-    	     cat  sda1.ext3-ptcl-img.gz.a*  | gunzip -c | partclone.restore -d -s - -o /dev/sda1
+    	    restore image from clonezilla(split, gzip,) 
+    with stdin source
+    	     cat  sda1.ext3-ptcl-img.gz.a*  | gunzip -c | 
+    partclone.restore -d -s - -o /dev/sda1
     
     	    restore  raw  image  from  partclone.dd
-    	     partclone.dd  -d  -c  -s  /dev/sda1  -o  - | partclone.restore -d -s - -o /dev/sdb1
+    	     partclone.dd  -d  -c  -s  /dev/sda1  -o  - | 
+    partclone.restore -d -s - -o /dev/sdb1
     
     
     DIAGNOSTICS
            The following diagnostics may be issued on stderr:
     
-           partclone.restore provides some return codes, that can be used in scripts:
+           partclone.restore provides some return codes, that 
+    can be used in scripts:
     
            Code   Diagnostic
            0      Program exited successfully.
@@ -109,12 +142,14 @@ Don't edit this page directly, it is converted from man page.
     
     
     BUGS
-           Report bugs to thomas@nchc.org.tw or http://partclone.org.
+           Report bugs to thomas@nchc.org.tw or 
+    http://partclone.org.
     
            You can get support at http://partclone.org
     
     SEE ALSO
-           partclone(8), partclone.chkimg(8), partclone.restore(8), partclone.dd(8), partclone.info(8)
+           partclone(8), partclone.chkimg(8), 
+    partclone.restore(8), partclone.dd(8), partclone.info(8)
     
     AUTHOR
            Yu-Chin Tsai <thomas@nchc.org.tw>
@@ -122,14 +157,21 @@ Don't edit this page directly, it is converted from man page.
     COPYRIGHT
            Copyright © 2007 Yu-Chin Tsai
     
-           This manual page was written for the Debian system (and may be used by others).
+           This manual page was written for the Debian system 
+    (and may be used by others).
     
-           Permission is granted to copy, distribute and/or modify this document under the terms of the GNU General Public License, Version 2 or (at your option) any later
+           Permission is granted to copy, distribute and/or 
+    modify this document under the terms of the GNU General 
+    Public License, Version 2 or (at your option) any later
            version published by the Free Software Foundation.
     
-           On Debian systems, the complete text of the GNU General Public License can be found in /usr/share/common-licenses/GPL.
+           On Debian systems, the complete text of the GNU 
+    General Public License can be found in 
+    /usr/share/common-licenses/GPL.
     
     
     
     
-    partclone.restore							       09/19/2015							    PARTCLONE.RESTORE(8)
+    partclone.restore					
+    		       09/19/2015			
+    				    PARTCLONE.RESTORE(8)
