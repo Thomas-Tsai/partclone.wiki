@@ -86,7 +86,7 @@ Installation
 ------------
 
 * [Debian/Ubuntu](wiki/Debian-ubuntu)
-* [Fedora/Red Hat](wiki/Fedora)
+* [Fedora/Red Hat/Centos](wiki/Centos)
 * [Source code](wiki/Source-compile)
 * [Build Debian Package](wiki/Build-Package)
 
