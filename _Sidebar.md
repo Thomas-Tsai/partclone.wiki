@@ -1,9 +1,9 @@
-About Partclone
+* [About Partclone](wiki/Home)
 
-Features
+* [Features](wiki#features)
 
-Installation
+* [Installation](wiki#installation)
 
-Usage
+* [Usage](wiki/Usage)
 
-Tips
+* [Tips](wiki/Tips)
