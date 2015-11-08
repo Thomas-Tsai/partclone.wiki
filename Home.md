@@ -6,7 +6,7 @@ Welcome to Partclone
 Supported File System
 ---------------------
 
-**Partclone** now supports minix, ext2, ext3, ext4, hfs+, reiserfs, reiser4, vmfs3, vmfs5, jfs, ufs, xfs ,fat, ntfs and btrfs.We made some utilies:
+**Partclone** now supports minix, ext2, ext3, ext4, hfs+, reiserfs, reiser4, vmfs3, vmfs5, jfs, ufs, xfs, f2fs, nilfs, fat, ntfs and btrfs.We made some utilies:
 
 * partclone.ext2, ext3, ext4, extfs
 * partclone.reiserfs
@@ -20,6 +20,8 @@ Supported File System
 * partclone.jfs
 * partclone.minix
 * partclone.btrfs
+* partclone.f2fs
+* partclone.nilfs
 
 Features
 --------
@@ -51,6 +53,8 @@ The goal of Partclone is to support most major file systems in the world. We spe
 | HFS plus  | X(ref:HFS Plus Volume Format)    | partclone.hfsplus , partclone.hfsp or partclone.hfs+
 | UFS2      | ufsutilies                       | partclone.ufs
 | VMFS      | vmfs-tools                       | partclone.vmfs
+| NILFS     | nilfs-tools                      | partclone.nilfs
+| F2FS      | f2fs-tools                       | partclone.f2fs
 
 
 ### Other Features
@@ -69,13 +73,13 @@ The goal of Partclone is to support most major file systems in the world. We spe
 Usage
 -----
 
-* [partclone](wiki/man_partclone).extfs, reiserfs, fat, ntfs ...
-* [partclone.dd](wiki/man_dd)
-* [partclone.chkimg](wiki/man_chkimg)
-* [partclone.info](wiki/man_info)
-* [artclone.restore](wiki/man_restore)
-* [partclone.ntfsreloc](wiki/man_ntfsreloc)
-* [partclone.VMFS_volume_member](wiki/man_VMFS_volume_member)
+* [partclone](wiki/partclone.md).extfs, reiserfs, fat, ntfs ...
+* [partclone.dd](wiki/partclone.dd.md)
+* [partclone.chkimg](wiki/partclone.chkimg.md)
+* [partclone.info](wiki/partclone.info.md)
+* [artclone.restore](wiki/partclone.restore.md)
+* [partclone.ntfsreloc](wiki/partclone.ntfsreloc.md)
+* [partclone.VMFS_volume_member](wiki/partclone.VMFS_volume_member.md)
 * [more Tips](wiki/Tips)
 
 Installation
