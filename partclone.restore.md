@@ -1,9 +1,8 @@
 Don't edit this page directly, it is converted from man page.
 
 
-    PARTCLONE.RESTORE(8)						
-    	  Partclone User Manual 				
-    		    PARTCLONE.RESTORE(8)
+    PARTCLONE.RESTORE(8)					   Partclone 
+    User Manual				       PARTCLONE.RESTORE(8)
     
     
     
@@ -20,31 +19,29 @@ Don't edit this page directly, it is converted from man page.
     
     DESCRIPTION
            partclone.restore is a part of Partclone project to restore 
-    all image made from partclone.[fstype] or partclone.dd. Partclone 
-    provide utilities to backup used
-           blocks and design for higher compatibility of the file system 
-    by using existing library, e.g. e2fslibs is used to read the used 
-    block of ext2 partition.
+    all image made from partclone.[fstype] or partclone.dd. Partclone
+           provide utilities to backup used blocks and design for higher 
+    compatibility of the file system by using existing library, e.g.
+           e2fslibs is used to read the used block of ext2 partition.
     
            Partclone supported file system include btrfs, ext2, ext3, 
-    ext4, reiserfs, reiser4, xfs and jfs for LINUX. Also support some 
-    non-linux operation system, ex:
-           NTFS, FAT, EXFAT(for Windows), HFS plus(APPLE MAC OS), 
-    UFS2(FreeBSD), VMFS(VMWare Vsphere). All partclone utils could be run 
-    like partclone.xxx is very smiliar
-           fsck or mkfs. For example, for backup/restore hfsplus, just 
-    run partclone.hfsp.
+    ext4, reiserfs, reiser4, xfs and jfs for LINUX. Also support some
+           non-linux operation system, ex: NTFS, FAT, EXFAT(for Windows), 
+    HFS plus(APPLE MAC OS), UFS2(FreeBSD), VMFS(VMWare Vsphere). All
+           partclone utils could be run like partclone.xxx is very 
+    smiliar fsck or mkfs. For example, for backup/restore hfsplus, just 
+    run
+           partclone.hfsp.
     
     OPTIONS
            The program follows the usual GNU command line syntax, with 
-    long options starting with two dashes (`-'). A summary of options is 
-    included below.
+    long options starting with two dashes (`-'). A summary of options is
+           included below.
     
            -s FILE, --source FILE
     	   Source FILE. The FILE could be a image file(made by 
-    partclone) or device depend on your action. Normanly, backup source 
-    is device, restore source is image
-    	   file.
+    partclone) or device depend on your action. Normanly, backup source is
+    	   device, restore source is image file.
     
     	   Receving data from pipe line is supported ONLY for 
     restoring, just ignore -s option or use '-' means receive data from 
@@ -52,9 +49,8 @@ Don't edit this page directly, it is converted from man page.
     
            -o FILE, --output FILE
     	   Output FILE. The FILE could be a image file(partclone will 
-    generate) or device depend on your action. Normanly, backup output to 
-    image file and restore
-    	   output to device.
+    generate) or device depend on your action. Normanly, backup output to
+    	   image file and restore output to device.
     
     	   Sending data to pipe line is also supported ONLY for 
     back-up, just ignore -o option or use '-' means send data to stdout.
@@ -157,9 +153,9 @@ Don't edit this page directly, it is converted from man page.
     used by others).
     
            Permission is granted to copy, distribute and/or modify this 
-    document under the terms of the GNU General Public License, Version 2 
-    or (at your option) any later
-           version published by the Free Software Foundation.
+    document under the terms of the GNU General Public License, Version 2
+           or (at your option) any later version published by the Free 
+    Software Foundation.
     
            On Debian systems, the complete text of the GNU General Public 
     License can be found in /usr/share/common-licenses/GPL.
@@ -167,6 +163,6 @@ Don't edit this page directly, it is converted from man page.
     
     
     
-    partclone.restore						
-    	       09/19/2015					
-    		    PARTCLONE.RESTORE(8)
+    partclone.restore						 
+    09/19/2015					       
+    PARTCLONE.RESTORE(8)

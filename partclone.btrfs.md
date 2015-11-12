@@ -1,9 +1,8 @@
 Don't edit this page directly, it is converted from man page.
 
 
-    PARTCLONE(8)							
-    	  Partclone User Manual 				
-    			    PARTCLONE(8)
+    PARTCLONE(8)						   Partclone 
+    User Manual					       PARTCLONE(8)
     
     
     
@@ -12,31 +11,32 @@ Don't edit this page directly, it is converted from man page.
     
     SYNOPSIS
            partclone.[fstype] {[-c | --clone] [-r | --restore] [-b | 
-    --dev-to-dev]} {[-s | --source] source} {[[-o | --output] [-O | 
-    --overwrite]] target}
-    			  [[-dX | --debug=X] [--restore_raw_file]] 
-    [[-z | --buffer_size] [-N | --ncurses]] [[-q | --quiet] [-f | 
-    --UI-fresh]]
-    			  [[-F | --force] [-I | --ignore_fschk]] 
-    [[--ignore_crc] [-X | --dialog] [-C | --nocheck]] [[-R | --rescue] 
-    [-L | --logfile] logfile]
+    --dev-to-dev]} {[-s | --source] source}
+    			  {[[-o | --output] [-O | --overwrite]] 
+    target} [[-dX | --debug=X] [--restore_raw_file]]
+    			  [[-z | --buffer_size] [-N | --ncurses]] 
+    [[-q | --quiet] [-f | --UI-fresh]] [[-F | --force] [-I | 
+    --ignore_fschk]]
+    			  [[--ignore_crc] [-X | --dialog] [-C | 
+    --nocheck]] [[-R | --rescue] [-L | --logfile] logfile]
     
     DESCRIPTION
            partclone.[fstype] is a part of Partclone project. Partclone 
-    provide utilities to backup used blocks and design for higher 
-    compatibility of the file system by
-           using existing library, e.g. e2fslibs is used to read the used 
-    block of ext2 partition.
+    provide utilities to backup used blocks and design for higher
+           compatibility of the file system by using existing library, 
+    e.g. e2fslibs is used to read the used block of ext2 partition.
     
            Partclone supported file system include btrfs, ext2, ext3, 
-    ext4, reiserfs, reiser4, f2fs, nilfs, xfs and jfs for LINUX. Also 
-    support some non-linux operation
-           system, ex: NTFS, FAT and EXFAT(for Windows), HFS plus(APPLE 
-    MAC OS), UFS2(FreeBSD), VMFS(VMWare Vsphere) and MINIX(MINIX3).
+    ext4, reiserfs, reiser4, xfs and jfs for LINUX. Also support some
+           non-linux operation system, ex: NTFS, FAT and EXFAT(for 
+    Windows), HFS plus(APPLE MAC OS), UFS2(FreeBSD), VMFS(VMWare Vsphere) 
+    and
+           MINIX(MINIX3).
     
            All partclone utils could be run like partclone.[fstype] is 
     very smiliar fsck or mkfs. For example, for backup/restore hfsplus, 
-    just run partclone.hfsp
+    just
+           run partclone.hfsp
     
     		  File System		  partclone.[fstype]
     
@@ -55,19 +55,18 @@ Don't edit this page directly, it is converted from man page.
     		  exfat 		  partclone.exfat
     		  minix 		  partclone.minix
     		  f2fs			  partclone.f2fs
-    		  nilfs 		  partclone.nilfs
+    		  nilfs2		  partclone.nilfs2
     
     
     OPTIONS
            The program follows the usual GNU command line syntax, with 
-    long options starting with two dashes (`-'). A summary of options is 
-    included below.
+    long options starting with two dashes (`-'). A summary of options is
+           included below.
     
            -s FILE, --source FILE
     	   Source FILE. The FILE could be a image file(made by 
-    partclone) or device depend on your action. Normanly, backup source 
-    is device, restore source is image
-    	   file.
+    partclone) or device depend on your action. Normanly, backup source is
+    	   device, restore source is image file.
     
     	   Receving data from pipe line is supported ONLY for 
     restoring, just ignore -s option or use '-' means receive data from 
@@ -75,9 +74,8 @@ Don't edit this page directly, it is converted from man page.
     
            -o FILE, --output FILE
     	   Output FILE. The FILE could be a image file(partclone will 
-    generate) or device depend on your action. Normanly, backup output to 
-    image file and restore
-    	   output to device.
+    generate) or device depend on your action. Normanly, backup output to
+    	   image file and restore output to device.
     
     	   Sending data to pipe line is also supported ONLY for 
     back-up, just ignore -o option or use '-' means send data to stdout.
@@ -196,9 +194,9 @@ Don't edit this page directly, it is converted from man page.
     used by others).
     
            Permission is granted to copy, distribute and/or modify this 
-    document under the terms of the GNU General Public License, Version 2 
-    or (at your option) any later
-           version published by the Free Software Foundation.
+    document under the terms of the GNU General Public License, Version 2
+           or (at your option) any later version published by the Free 
+    Software Foundation.
     
            On Debian systems, the complete text of the GNU General Public 
     License can be found in /usr/share/common-licenses/GPL.
@@ -206,6 +204,6 @@ Don't edit this page directly, it is converted from man page.
     
     
     
-    partclone							
-    	       11/08/2015					
-    			    PARTCLONE(8)
+    partclone							 
+    11/12/2015						       
+    PARTCLONE(8)

@@ -15,7 +15,7 @@ The goal of Partclone is to support most major file systems in the world. We spe
 Supported File System
 ---------------------
 
-**Partclone** now supports minix, ext2, ext3, ext4, hfs+, reiserfs, reiser4, vmfs3, vmfs5, jfs, ufs, xfs, f2fs, nilfs, fat, ntfs and btrfs.We made some utilies:
+**Partclone** now supports minix, ext2, ext3, ext4, hfs+, reiserfs, reiser4, vmfs3, vmfs5, jfs, ufs, xfs, f2fs, nilfs2, fat, ntfs and btrfs.We made some utilies:
 
 * partclone.ext2, ext3, ext4, extfs
 * partclone.reiserfs
@@ -30,7 +30,7 @@ Supported File System
 * partclone.minix
 * partclone.btrfs
 * partclone.f2fs
-* partclone.nilfs
+* partclone.nilfs2
 
 ### File System and library
 
@@ -54,7 +54,7 @@ Supported File System
 | HFS plus  | X(ref:HFS Plus Volume Format)    | partclone.hfsplus , partclone.hfsp or partclone.hfs+
 | UFS2      | ufsutilies                       | partclone.ufs
 | VMFS      | vmfs-tools                       | partclone.vmfs
-| NILFS     | nilfs-tools                      | partclone.nilfs
+| NILFS2    | nilfs-tools                      | partclone.nilfs2
 | F2FS      | f2fs-tools                       | partclone.f2fs
 
 

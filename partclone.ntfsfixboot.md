@@ -1,9 +1,8 @@
 Don't edit this page directly, it is converted from man page.
 
 
-    PARTCLONE.NTFSFIXB(8)						
-    	  Partclone User Manual 				
-    		   PARTCLONE.NTFSFIXB(8)
+    PARTCLONE.NTFSFIXB(8)					   Partclone 
+    User Manual				      PARTCLONE.NTFSFIXB(8)
     
     
     
@@ -17,15 +16,15 @@ Don't edit this page directly, it is converted from man page.
     
     DESCRIPTION
            partclone.ntfsfixboot is NOT a part of Partclone project but 
-    included to fix ntfs boot issue. Partclone provide utilities to 
-    backup used blocks and design for
-           higher compatibility of the file system by using existing 
-    library, e.g. e2fslibs is used to read the used block of ext2 
-    partition.
+    included to fix ntfs boot issue. Partclone provide utilities to backup
+           used blocks and design for higher compatibility of the file 
+    system by using existing library, e.g. e2fslibs is used to read the 
+    used
+           block of ext2 partition.
     
            Partclone.ntfsfixboot deals with braindeadness with moving 
-    NTFS filesystems. writted by Orgad Shaneh (2009) and Daniel J. Grace 
-    (2006).
+    NTFS filesystems. writted by Orgad Shaneh (2009) and Daniel J. Grace
+           (2006).
     
     OPTIONS
            The program follows the usual GNU command line syntax,a 
@@ -91,9 +90,9 @@ Don't edit this page directly, it is converted from man page.
     used by others).
     
            Permission is granted to copy, distribute and/or modify this 
-    document under the terms of the GNU General Public License, Version 2 
-    or (at your option) any later
-           version published by the Free Software Foundation.
+    document under the terms of the GNU General Public License, Version 2
+           or (at your option) any later version published by the Free 
+    Software Foundation.
     
            On Debian systems, the complete text of the GNU General Public 
     License can be found in /usr/share/common-licenses/GPL.
@@ -101,6 +100,6 @@ Don't edit this page directly, it is converted from man page.
     
     
     
-    partclone.ntfsfixboot						
-    	       10/08/2015					
-    		   PARTCLONE.NTFSFIXB(8)
+    partclone.ntfsfixboot						 
+    10/08/2015					      
+    PARTCLONE.NTFSFIXB(8)

@@ -1,9 +1,8 @@
 Don't edit this page directly, it is converted from man page.
 
 
-    PARTCLONE.INFO(8)						
-    	  Partclone User Manual 				
-    		       PARTCLONE.INFO(8)
+    PARTCLONE.INFO(8)					   Partclone 
+    User Manual					  PARTCLONE.INFO(8)
     
     
     
@@ -16,24 +15,24 @@ Don't edit this page directly, it is converted from man page.
     DESCRIPTION
            partclone.info is a part of Partclone project to retrive 
     partition head information from image file. Partclone provide 
-    utilities to backup used blocks and design
-           for higher compatibility of the file system by using existing 
-    library, e.g. e2fslibs is used to read the used block of ext2 
-    partition.
+    utilities to
+           backup used blocks and design for higher compatibility of the 
+    file system by using existing library, e.g. e2fslibs is used to read
+           the used block of ext2 partition.
     
            Partclone supported file system include btrfs, ext2, ext3, 
-    ext4, reiserfs, reiser4, xfs and jfs for LINUX. Also support some 
-    non-linux operation system, ex:
-           NTFS, FAT, EXFAT(for Windows), HFS plus(APPLE MAC OS), 
-    UFS2(FreeBSD), VMFS(VMWare Vsphere). All partclone utils could be run 
-    like partclone.xxx is very smiliar
-           fsck or mkfs. For example, for backup/restore hfsplus, just 
-    run partclone.hfsp.
+    ext4, reiserfs, reiser4, xfs and jfs for LINUX. Also support some
+           non-linux operation system, ex: NTFS, FAT, EXFAT(for Windows), 
+    HFS plus(APPLE MAC OS), UFS2(FreeBSD), VMFS(VMWare Vsphere). All
+           partclone utils could be run like partclone.xxx is very 
+    smiliar fsck or mkfs. For example, for backup/restore hfsplus, just 
+    run
+           partclone.hfsp.
     
     OPTIONS
            The program follows the usual GNU command line syntax, with 
-    long options starting with two dashes (`-'). A summary of options is 
-    included below.
+    long options starting with two dashes (`-'). A summary of options is
+           included below.
     
            FILE
     	   Image FILE. The FILE could be a image file(made by 
@@ -81,9 +80,9 @@ Don't edit this page directly, it is converted from man page.
     used by others).
     
            Permission is granted to copy, distribute and/or modify this 
-    document under the terms of the GNU General Public License, Version 2 
-    or (at your option) any later
-           version published by the Free Software Foundation.
+    document under the terms of the GNU General Public License, Version 2
+           or (at your option) any later version published by the Free 
+    Software Foundation.
     
            On Debian systems, the complete text of the GNU General Public 
     License can be found in /usr/share/common-licenses/GPL.
@@ -91,6 +90,6 @@ Don't edit this page directly, it is converted from man page.
     
     
     
-    partclone.info							
-    	       09/19/2015					
-    		       PARTCLONE.INFO(8)
+    partclone.info							 
+    09/19/2015						  
+    PARTCLONE.INFO(8)
