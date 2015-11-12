@@ -1,4 +1,13 @@
 # Partclone News
+## **release 0.2.86**
+
+This release we update:
+
+* fix fat cluster count
+* fix nilfs mount issue
+* add zh_CN lang support
+
+_Posted by Thomas 2015-11-12_
 
 ## **release 0.2.85**
 
