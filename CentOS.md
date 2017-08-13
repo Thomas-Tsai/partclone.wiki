@@ -1,10 +1,10 @@
-## Centos7 with docker
+## CentOS 7 with docker
 some basic develop package for develop and compile:
 
     yum update
     yum install gcc glibc glibc-common 
     yum install libuuid-devel
-    yum groupliss
+    yum grouplist
     yum groupinstall "development tools"
     yum install rpm-build
 
@@ -18,7 +18,7 @@ some basic develop package for develop and compile:
 
 ### some package need enable EPEL repository
 
-    su -c 'rpm -Uvh http://download.fedoraproject.org/pub/epel/7/x86_64/e/epel-release-7-2.noarch.rpm'
+    su -c 'rpm -Uvh https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm'
     yum install ntfs-3g-devel
 
 ### compile
