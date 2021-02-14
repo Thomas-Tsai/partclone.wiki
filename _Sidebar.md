@@ -2,7 +2,7 @@
 
 * [Features](Home#features)
 
-* [Installation](Home#installation)
+* [Installation & Build](Home#installation)
 
 * [Usage](Usage)
 
