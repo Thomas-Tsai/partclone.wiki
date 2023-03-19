@@ -37,20 +37,20 @@ Supported File System
 
 | FS        | Library                          | Utility
 | --------- | -------------------------------- | ------------------------------------------------------
-| Btrfs     | btrfs-tools                      | partclone.btrfs
+| Btrfs     | [btrfs-tools](https://packages.debian.org/search?keywords=btrfs-tools) | partclone.btrfs
 | Minix     | X                                | partclone.minix
-| Ext2      | e2fsprogs                        | partclone.ext2 or partclone.extfs
-| Ext3      | e2fsprogs                        | partclone.ext3 or partclone.extfs
-| Ext4      | e2fsprogs                        | partclone.ext4 or partclone.extfs
+| Ext2      | [e2fsprogs](https://packages.debian.org/search?keywords=e2fsprogs)     | partclone.ext2 or partclone.extfs
+| Ext3      | [e2fsprogs](https://packages.debian.org/search?keywords=e2fsprogs)     | partclone.ext3 or partclone.extfs
+| Ext4      | [e2fsprogs](https://packages.debian.org/search?keywords=e2fsprogs)     | partclone.ext4 or partclone.extfs
 | Reiserfs  | libreiserfs                      | partclone.reiserfs
 | Reiser4   | reiser4progs                     | partclone.reiser4
 | XFS       | xfslibs                          | partclone.xfs
 | JFS       | jfsutils                         | partclone.jfs
-| NTFS      | ntfsprogs                        | partclone.ntfs
+| NTFS      | [ntfs-3g](https://packages.debian.org/search?keywords=ntfs-3g)         | partclone.ntfs
 | FAT 12    | X                                | partclone.fat12 or partclone.vfat
 | FAT 16    | X                                | partclone.fat16 or partclone.vfat
 | FAT 32    | X                                | partclone.fat32 or partclone.vfat
-| exFAT     | fuse-exfat                       | partclone.exfat
+| exFAT     | [exfatprogs](https://packages.debian.org/search?keywords=exfatprogs)                      | partclone.exfat
 | HFS plus  | X(ref:HFS Plus Volume Format)    | partclone.hfsplus , partclone.hfsp or partclone.hfs+
 | UFS2      | ufsutilies                       | partclone.ufs
 | VMFS      | vmfs-tools                       | partclone.vmfs
