@@ -87,7 +87,7 @@ Usage
 Installation
 ------------
 
-* [Debian/Ubuntu](Debian-ubuntu)
+* [Debian/Ubuntu](Debian/ubuntu)
 * [Fedora/Red Hat/CentOS](Centos)
 * [Source code](Source-compile)
 * [Build Debian Package](Build-Package)
