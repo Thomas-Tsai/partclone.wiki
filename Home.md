@@ -90,6 +90,7 @@ Installation
 * [Fedora/Red Hat/CentOS](Centos)
 * [Source code](Source-compile)
 * [Build Debian Package](Build-Package)
+* [docker](docker)
 
 Team Information
 ----------------
