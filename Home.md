@@ -31,6 +31,7 @@ Supported File System
 * partclone.btrfs
 * partclone.f2fs
 * partclone.nilfs2
+* partclone.apfs
 
 ### File System and library
 
@@ -97,7 +98,7 @@ Team Information
 
 Project Admins: Thomas_Tsai
 
-Co-developer: Jazz Yao-Tsung Wang, Steven Shiau, Ceasar Sun, Yavor Nikolov
+Co-developer: Jazz Yao-Tsung Wang, Steven Shiau, Ceasar Sun and more [contributors](https://github.com/Thomas-Tsai/partclone/graphs/contributors)
 
 Operating System: Linux
 
