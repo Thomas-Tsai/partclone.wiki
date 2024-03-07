@@ -1,7 +1,7 @@
 Welcome to Partclone
-======================
+====================
 
-**Partclone** is a project similar to the well-known backup utility "Partition Image," a.k.a "Partimage." Partclone provides utilities to back up and restore used blocks of a partition and it is designed for higher compatibility of the file system by using existing library,  e.g. e2fslibs is used to read and write the ext2 partition.
+**Partclone** is a project similar to the well-known backup utility "Partition Image," a.k.a "Partimage." Partclone provides utilities to back up and restore used blocks of a partition and it is designed for higher compatibility of the file system by using existing libraries. For example, the `e2fslibs` library is used to read and write an `ext2` partition.
 
 ![partclone - running](https://raw.githubusercontent.com/wiki/Thomas-Tsai/partclone/partclone.png)
 
@@ -12,10 +12,12 @@ Features
 
 The goal of Partclone is to support most major file systems in the world. We spend much time doing this and continually develop new file systems. Partclone is an **image engine**, not only to **save** the file system to an image or to **restore** an image to a partition, but also to clone devices. It also supports **pipe**, **stdin**, and **stdout** which is helpful for advanced administrators to script special features via partclone utilities. For the **rescue** situation, the rescue mode of Partclone would try to skip bad blocks and backup all good blocks for the partitions. The **ddrescue** program is another better solution to save bad disks/partitions while with partclone's help by listing all used blocks as **domain file**, it could make ddrescue smarter and faster when dumping a partition. All Partclone commands are in text mode and **ncurses** interface. If you prefer to save more resources, **quiet mode** could be used. All backup blocks will be verified by **crc32** to make sure the data are correct. You could check the [usage docs](Usage) to get more information.
 
-Supported File System
----------------------
+Supported File Systems
+----------------------
 
-**Partclone** now supports minix, ext2, ext3, ext4, hfs+, reiserfs, reiser4, vmfs3, vmfs5, jfs, ufs, xfs, f2fs, nilfs2, fat, ntfs and btrfs.We made some utilities:
+**Partclone** now supports `minix`, `ext2`, `ext3`, `ext4`, `hfs+`, `reiserfs`, `reiser4`, `vmfs3`, `vmfs5`, `jfs`, `ufs`, `xfs`, `f2fs`, `nilfs2`, `fat`, `ntfs` and `btrfs`.
+
+We made some utilities:
 
 * partclone.ext2, ext3, ext4, extfs
 * partclone.reiserfs
