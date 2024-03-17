@@ -1,9 +1,9 @@
-* [About Partclone](Home)
+[About Partclone](Home)
 
-* [Features](Home#features)
+[Features](Home#features)
 
-* [Installation & Build](Home#installation)
+[Installation & Build](Home#installation)
 
-* [Usage](Usage) (`man` pages)
+[Usage](Usage) (`man` pages)
 
-* [Tips](Tips)
+[Tips](Tips)
