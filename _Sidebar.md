@@ -4,6 +4,6 @@
 
 * [Installation & Build](Home#installation)
 
-* [Usage](Usage)
+* [Usage](Usage) (`man` pages)
 
 * [Tips](Tips)
