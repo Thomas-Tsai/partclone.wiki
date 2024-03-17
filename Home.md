@@ -15,7 +15,7 @@ The goal of Partclone is to support most major file systems in the world. We spe
 Supported File Systems
 ----------------------
 
-**Partclone** now supports `minix`, `ext2`, `ext3`, `ext4`, `hfs+`, `reiserfs`, `reiser4`, `vmfs3`, `vmfs5`, `jfs`, `ufs`, `xfs`, `f2fs`, `nilfs2`, `fat`, `ntfs` and `btrfs`.
+**Partclone** now supports `minix`, `ext2`, `ext3`, `ext4`, `hfs+`, `reiserfs`, `reiser4`, `vmfs3`, `vmfs5`, `jfs`, `ufs`, `xfs`, `f2fs`, `nilfs2`, `FAT`, `NTFS` and `btrfs`.
 
 We made some utilities:
 
